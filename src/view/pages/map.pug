@@ -1,0 +1,25 @@
+extends ../layouts/default
+
+block vars
+    -
+        const page = {
+            title: 'Map Template'
+        };
+
+block main
+    section.map
+        .container
+            .grid-element
+                .grid-element__border
+                    .grid-element__border-top
+                    .grid-element__border-bottom
+                .grid-element__title Решения для инвестиционной деятельности
+                .grid-element__block
+                    .grid-element__subtitle Поддержка брокеров и фондового отдела банка
+                    .grid-element__logos
+                        .grid-element__logo
+                            img(src='https://static.cnews.ru/img/logo_db/uc1/rostelekom.png', alt='')
+                        .grid-element__logo
+                            img(src='https://static.cnews.ru/img/logo_db/uc/kontur1.svg', alt='')
+                        .grid-element__logo
+                            img(src='https://static.cnews.ru/img/logo_db/vk_tek/vk-tech-en.svg', alt='')

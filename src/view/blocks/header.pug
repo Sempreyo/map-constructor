@@ -1,0 +1,28 @@
+header.header
+	.container.header__container
+		.header__partners
+			.partner
+				p.partner__caption Подготовлено
+				.partner__logo
+					+icon('logo-cna')(width='110', height='29')
+			.partner
+				p.partner__caption Партнер
+				.partner__logo
+					+icon('logo-cna')(width='110', height='29')
+		.header__content
+			.header__type Карта рынка
+			.header__content-inner
+				h1.header__title Российский рынок унифицированных коммуникаций
+				h2.header__description Отечественные разработчики комплексных решений для корпоративного общения и совместной работы
+			.header__date Выпуск 1 / 2025
+		.header__nav
+			label.search
+				span.search__caption Найти компанию <span class="search__found" hidden>(найдено <span id='countMatches'></span> совпадений)</span>
+				span.search__wrapper
+					input(type='search' placeholder=' ')
+					.search__logo
+						+icon('search')(width='21', height='21')
+			a.pdf(href='#')
+				span Скачать PDF
+				+icon('pdf')(width='35', height='44')
+			a.rules(href='https://www.cnews.ru/reviews/rossijskie_sistemy_unifitsirovannyh/articles/cnews_analytics_vpervye_opublikoval_kartu_1/' target='_blank') Методика составления карты

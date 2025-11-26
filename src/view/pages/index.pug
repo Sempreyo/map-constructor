@@ -1,0 +1,22 @@
+extends ../layouts/admin
+
+block vars
+	-
+		const page = {
+			title: 'Map Constructor'
+		};
+
+block main
+	.container
+		section.tabs
+			.tabs__items
+				a.tabs__item.active(href='#') Параметры карты
+				a.tabs__item(href='#') Редактирование логотипов
+				a.tabs__item(href='#') Превью карты
+			.tabs__inner
+				.tabs__content.active 123
+				.tabs__content 456
+				.tabs__content 789
+
+		section.map
+

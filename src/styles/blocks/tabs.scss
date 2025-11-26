@@ -1,0 +1,40 @@
+.tabs {
+    &__items {
+        display: flex;
+        align-items: flex-end;
+    }
+
+    &__item {
+        padding: 10px 20px;
+        border-bottom: 2px solid transparent;
+        transition: 0.3s ease;
+
+        &.active {
+            border-bottom-color: $color-border;
+            cursor: default;
+        }
+
+        &:hover:not(.tabs__item.active) {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+    }
+
+    &__inner {
+        position: relative;
+    }
+
+    &__content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 30px 20px;
+        opacity: 0;
+        pointer-events: none;
+        transition: 0.3s ease;
+
+        &.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    }
+}
