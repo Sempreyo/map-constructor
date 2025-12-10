@@ -10,7 +10,7 @@
         transition: 0.3s ease;
 
         &.active {
-            border-bottom-color: $color-border;
+            border-bottom-color: $color-border-accent;
             cursor: default;
         }
 
@@ -27,6 +27,7 @@
         position: absolute;
         top: 0;
         left: 0;
+        width: 100%;
         padding: 30px 20px;
         opacity: 0;
         pointer-events: none;
@@ -36,5 +37,11 @@
             opacity: 1;
             pointer-events: auto;
         }
+    }
+
+    &__forms {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
     }
 }

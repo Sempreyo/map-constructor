@@ -1,0 +1,7 @@
+mixin field(label, inputType, inputName, inputPlaceholder, className)
+    label.field(class=className)
+        span.field__label!= label
+        if inputType == 'text' || inputType == 'email' || inputType == 'tel'
+            input.field__input(type=inputType, name=inputName, placeholder=inputPlaceholder)
+        else if inputType == 'textarea'
+            textarea.field__input.field__input--textarea(name=inputName, placeholder=inputPlaceholder)

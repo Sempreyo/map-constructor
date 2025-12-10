@@ -38,7 +38,7 @@ body {
 	text-rendering: optimizeSpeed;
 	font-family: $mainFont;
 	background-color: $white;
-	color: $black;
+	color: $color-text;
 	font-weight: 400;
 	font-size: 18px;
 	line-height: 1.2;
@@ -61,7 +61,7 @@ section {
 }
 
 a {
-	color: $black;
+	color: $color-text;
 	text-decoration: none;
 }
 
@@ -90,10 +90,6 @@ input,
 textarea {
 	padding: 0;
 	margin: 0;
-
-	&:focus::placeholder {
-		opacity: 0;
-	}
 }
 
 ul,

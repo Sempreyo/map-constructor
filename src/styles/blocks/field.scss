@@ -1,0 +1,46 @@
+.field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    &__label {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    &__input {
+        width: 100%;
+        background: $white;
+        border: 2px solid $color-border;
+        border-radius: 4px;
+        padding: 13px 22px;
+        transition: 0.3s ease;
+
+        &:hover {
+            border-color: $color-border-accent;
+        }
+
+        &::placeholder {
+            font-family: $mainFont;
+            font-size: 16px;
+            line-height: 1.5;
+            color: rgba($color-placeholder, 0.5);
+            transition: 0.3s ease;
+        }
+
+        &:focus {
+            border-color: $color-border-accent;
+
+            &::placeholder {
+                opacity: 0;
+            }
+        }
+
+        &--textarea {
+            min-height: 120px;
+            resize: none;
+        }
+    }
+}

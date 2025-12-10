@@ -14,12 +14,266 @@
         <section class="tabs">
           <div class="tabs__items"><a class="tabs__item active" href="#">Параметры карты</a><a class="tabs__item" href="#">Редактирование логотипов</a><a class="tabs__item" href="#">Превью карты</a></div>
           <div class="tabs__inner">
-            <div class="tabs__content active">123</div>
-            <div class="tabs__content">456</div>
+            <div class="tabs__content active">
+              <form class="tabs__forms" action="/" method="post">
+                <div class="form">
+                  <div class="form__title">Основные настройки</div>
+                  <div class="form__inner">
+                    <label class="field"><span class="field__label">Фоновая картинка</span>
+                      <input class="field__input" type="text" name="map_bg" placeholder="https://static.cnews.ru/img/cnews/2025/10/29/ekosystem-bg.jpg">
+                    </label>
+                    <label class="field"><span class="field__label">Название карты</span>
+                      <input class="field__input" type="text" name="map_title" placeholder="Российские экосистемы">
+                    </label>
+                    <label class="field"><span class="field__label">Дата выпуска</span>
+                      <input class="field__input" type="text" name="map_date" placeholder="Выпуск 4, октябрь 2025">
+                    </label>
+                    <label class="field"><span class="field__label">Описание карты</span>
+                      <textarea class="field__input field__input--textarea" name="map_text" placeholder="Ключевые игроки отечественного рынка продуктов для бэкапа"></textarea>
+                    </label>
+                  </div>
+                </div>
+                <div class="form">
+                  <div class="form__title">Партнеры</div>
+                  <div class="form__inner">
+                    <label class="field"><span class="field__label">Заголовок</span>
+                      <input class="field__input" type="text" name="partners_title" placeholder="Партнер">
+                    </label>
+                    <label class="field"><span class="field__label">Описание</span>
+                      <input class="field__input" type="text" name="partners_text" placeholder="OpenYard — российский производитель серверного оборудования. Компания производит корпоративные серверы (базовая линейка 19&quot;) и 21&quot;-решения в архитектуре OCP (Open Compute Project) на собственном заводе в Рязани. Продукция внесена в реестр Минпромторга РФ.">
+                    </label>
+                    <div class="form__part">
+                      <div class="form__subtitle">Партнер 1</div>
+                      <label class="field"><span class="field__label">Логотип</span>
+                        <input class="field__input" type="text" name="partners_logo_1" placeholder="https://static.cnews.ru/img/logo_db/open_yard/logotip_openyard_2.png">
+                      </label>
+                      <label class="field"><span class="field__label">Ссылка</span>
+                        <input class="field__input" type="text" name="partners_link_1" placeholder="https://openyard.ru/">
+                      </label>
+                      <label class="field"><span class="field__label">Токен</span>
+                        <input class="field__input" type="text" name="partners_erid_1" placeholder="LjN8KQUna">
+                      </label>
+                      <label class="field"><span class="field__label">Имя компании</span>
+                        <input class="field__input" type="text" name="partners_company_1" placeholder="ООО «Центр открытых разработок»">
+                      </label>
+                      <label class="field"><span class="field__label">ИНН/ОГРН</span>
+                        <input class="field__input" type="text" name="partners_inn_1" placeholder="9705156518/1217700263340">
+                      </label>
+                      <label class="field"><span class="field__label">Сайт</span>
+                        <input class="field__input" type="text" name="partners_site_1" placeholder="https://openyard.ru/">
+                      </label>
+                    </div>
+                    <div class="form__part">
+                      <div class="form__subtitle">Партнер 2</div>
+                      <label class="field"><span class="field__label">Логотип</span>
+                        <input class="field__input" type="text" name="partners_logo_2" placeholder="https://static.cnews.ru/img/logo_db/open_yard/logotip_openyard_2.png">
+                      </label>
+                      <label class="field"><span class="field__label">Ссылка</span>
+                        <input class="field__input" type="text" name="partners_link_2" placeholder="https://openyard.ru/">
+                      </label>
+                      <label class="field"><span class="field__label">Токен</span>
+                        <input class="field__input" type="text" name="partners_erid_2" placeholder="LjN8KQUna">
+                      </label>
+                      <label class="field"><span class="field__label">Имя компании</span>
+                        <input class="field__input" type="text" name="partners_company_2" placeholder="ООО «Центр открытых разработок»">
+                      </label>
+                      <label class="field"><span class="field__label">ИНН/ОГРН</span>
+                        <input class="field__input" type="text" name="partners_inn_2" placeholder="9705156518/1217700263340">
+                      </label>
+                      <label class="field"><span class="field__label">Сайт</span>
+                        <input class="field__input" type="text" name="partners_site_2" placeholder="https://openyard.ru/">
+                      </label>
+                    </div>
+                    <div class="form__part">
+                      <div class="form__subtitle">Партнер 3</div>
+                      <label class="field"><span class="field__label">Логотип</span>
+                        <input class="field__input" type="text" name="partners_logo_3" placeholder="https://static.cnews.ru/img/logo_db/open_yard/logotip_openyard_2.png">
+                      </label>
+                      <label class="field"><span class="field__label">Ссылка</span>
+                        <input class="field__input" type="text" name="partners_link_3" placeholder="https://openyard.ru/">
+                      </label>
+                      <label class="field"><span class="field__label">Токен</span>
+                        <input class="field__input" type="text" name="partners_erid_3" placeholder="LjN8KQUna">
+                      </label>
+                      <label class="field"><span class="field__label">Имя компании</span>
+                        <input class="field__input" type="text" name="partners_company_3" placeholder="ООО «Центр открытых разработок»">
+                      </label>
+                      <label class="field"><span class="field__label">ИНН/ОГРН</span>
+                        <input class="field__input" type="text" name="partners_inn_3" placeholder="9705156518/1217700263340">
+                      </label>
+                      <label class="field"><span class="field__label">Сайт</span>
+                        <input class="field__input" type="text" name="partners_site_3" placeholder="https://openyard.ru/">
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <div class="form">
+                  <div class="form__title">Цвет</div>
+                  <div class="form__inner">
+                    <label class="field"><span class="field__label">Заголовок</span>
+                      <input class="field__input" type="text" name="color_title" placeholder="#ffffff">
+                    </label>
+                    <label class="field"><span class="field__label">Описание</span>
+                      <input class="field__input" type="text" name="color_text" placeholder="#ffffff">
+                    </label>
+                    <label class="field"><span class="field__label">Подписи к заголовкам партнеров, кнопке PDF и поиску</span>
+                      <input class="field__input" type="text" name="color_label" placeholder="#ffffff">
+                    </label>
+                    <label class="field"><span class="field__label">Рамки</span>
+                      <input class="field__input" type="text" name="color_border" placeholder="#ffffff">
+                    </label>
+                    <label class="field"><span class="field__label">Подпись к типу карты</span>
+                      <input class="field__input" type="text" name="color_type" placeholder="#ffffff">
+                    </label>
+                    <label class="field"><span class="field__label">Фон ярлыка с датой</span>
+                      <input class="field__input" type="text" name="color_date_bg" placeholder="#ffffff">
+                    </label>
+                    <label class="field"><span class="field__label">Текст ярлыка с датой</span>
+                      <input class="field__input" type="text" name="color_date_text" placeholder="#ffffff">
+                    </label>
+                    <div class="form__part">
+                      <div class="form__subtitle">Скроллбар</div>
+                      <label class="field"><span class="field__label">Дорожка</span>
+                        <input class="field__input" type="text" name="color_title" placeholder="#ffffff">
+                      </label>
+                      <label class="field"><span class="field__label">Бегунок</span>
+                        <input class="field__input" type="text" name="color_text" placeholder="#ffffff">
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <button class="button" type="submit"><span>Сохранить</span>
+                </button>
+              </form>
+            </div>
+            <div class="tabs__content">
+              <form class="tabs__forms" action="/" method="post">
+                <div class="form">
+                  <div class="form__title">Структура карты</div>
+                  <div class="form__inner">
+                    <div class="group" id="group">
+                      <div class="group-item">
+                        <div class="group-item__wrapper">
+                          <div class="group-item__title">Недвижимость</div>
+                          <div class="group-item__buttons">
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#plus"></use>
+                              </svg>
+                            </div>
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#edit"></use>
+                              </svg>
+                            </div>
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#close"></use>
+                              </svg>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="group-item">
+                        <div class="group-item__wrapper">
+                          <div class="group-item__title">Фудтех</div>
+                          <div class="group-item__buttons">
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#plus"></use>
+                              </svg>
+                            </div>
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#edit"></use>
+                              </svg>
+                            </div>
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#close"></use>
+                              </svg>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="group">
+                          <div class="group-item">
+                            <div class="group-item__wrapper">
+                              <div class="group-item__title">Фудтех 1</div>
+                              <div class="group-item__buttons">
+                                <div class="group-item__button">
+                                  <svg width="20" height="20">
+                                    <use xlink:href="./images/sprite.svg#plus"></use>
+                                  </svg>
+                                </div>
+                                <div class="group-item__button">
+                                  <svg width="20" height="20">
+                                    <use xlink:href="./images/sprite.svg#edit"></use>
+                                  </svg>
+                                </div>
+                                <div class="group-item__button">
+                                  <svg width="20" height="20">
+                                    <use xlink:href="./images/sprite.svg#close"></use>
+                                  </svg>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="group-item">
+                            <div class="group-item__wrapper">
+                              <div class="group-item__title">Фудтех 2</div>
+                              <div class="group-item__buttons">
+                                <div class="group-item__button">
+                                  <svg width="20" height="20">
+                                    <use xlink:href="./images/sprite.svg#plus"></use>
+                                  </svg>
+                                </div>
+                                <div class="group-item__button">
+                                  <svg width="20" height="20">
+                                    <use xlink:href="./images/sprite.svg#edit"></use>
+                                  </svg>
+                                </div>
+                                <div class="group-item__button">
+                                  <svg width="20" height="20">
+                                    <use xlink:href="./images/sprite.svg#close"></use>
+                                  </svg>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="group-item">
+                        <div class="group-item__wrapper">
+                          <div class="group-item__title">Путешествия</div>
+                          <div class="group-item__buttons">
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#plus"></use>
+                              </svg>
+                            </div>
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#edit"></use>
+                              </svg>
+                            </div>
+                            <div class="group-item__button">
+                              <svg width="20" height="20">
+                                <use xlink:href="./images/sprite.svg#close"></use>
+                              </svg>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <button class="button form__add-group"><span>Добавить группу</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
             <div class="tabs__content">789</div>
           </div>
         </section>
-        <section class="map"></section>
       </div>
     </main>
   </body>

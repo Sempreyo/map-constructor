@@ -14,9 +14,115 @@ block main
 				a.tabs__item(href='#') Редактирование логотипов
 				a.tabs__item(href='#') Превью карты
 			.tabs__inner
-				.tabs__content.active 123
-				.tabs__content 456
+				.tabs__content.active
+					form.tabs__forms(action='/', method='post')
+						.form
+							.form__title Основные настройки
+							.form__inner
+								+field('Фоновая картинка', 'text', 'map_bg', 'https://static.cnews.ru/img/cnews/2025/10/29/ekosystem-bg.jpg')
+								+field('Название карты', 'text', 'map_title', 'Российские экосистемы')
+								+field('Дата выпуска', 'text', 'map_date', 'Выпуск 4, октябрь 2025')
+								+field('Описание карты', 'textarea', 'map_text', 'Ключевые игроки отечественного рынка продуктов для бэкапа')
+						.form
+							.form__title Партнеры
+							.form__inner
+								+field('Заголовок', 'text', 'partners_title', 'Партнер')
+								+field('Описание', 'text', 'partners_text', 'OpenYard — российский производитель серверного оборудования. Компания производит корпоративные серверы (базовая линейка 19") и 21"-решения в архитектуре OCP (Open Compute Project) на собственном заводе в Рязани. Продукция внесена в реестр Минпромторга РФ.')
+								.form__part
+									.form__subtitle Партнер 1
+									+field('Логотип', 'text', 'partners_logo_1', 'https://static.cnews.ru/img/logo_db/open_yard/logotip_openyard_2.png')
+									+field('Ссылка', 'text', 'partners_link_1', 'https://openyard.ru/')
+									+field('Токен', 'text', 'partners_erid_1', 'LjN8KQUna')
+									+field('Имя компании', 'text', 'partners_company_1', 'ООО «Центр открытых разработок»')
+									+field('ИНН/ОГРН', 'text', 'partners_inn_1', '9705156518/1217700263340')
+									+field('Сайт', 'text', 'partners_site_1', 'https://openyard.ru/')
+								.form__part
+									.form__subtitle Партнер 2
+									+field('Логотип', 'text', 'partners_logo_2', 'https://static.cnews.ru/img/logo_db/open_yard/logotip_openyard_2.png')
+									+field('Ссылка', 'text', 'partners_link_2', 'https://openyard.ru/')
+									+field('Токен', 'text', 'partners_erid_2', 'LjN8KQUna')
+									+field('Имя компании', 'text', 'partners_company_2', 'ООО «Центр открытых разработок»')
+									+field('ИНН/ОГРН', 'text', 'partners_inn_2', '9705156518/1217700263340')
+									+field('Сайт', 'text', 'partners_site_2', 'https://openyard.ru/')
+								.form__part
+									.form__subtitle Партнер 3
+									+field('Логотип', 'text', 'partners_logo_3', 'https://static.cnews.ru/img/logo_db/open_yard/logotip_openyard_2.png')
+									+field('Ссылка', 'text', 'partners_link_3', 'https://openyard.ru/')
+									+field('Токен', 'text', 'partners_erid_3', 'LjN8KQUna')
+									+field('Имя компании', 'text', 'partners_company_3', 'ООО «Центр открытых разработок»')
+									+field('ИНН/ОГРН', 'text', 'partners_inn_3', '9705156518/1217700263340')
+									+field('Сайт', 'text', 'partners_site_3', 'https://openyard.ru/')
+						.form
+							.form__title Цвет
+							.form__inner
+								+field('Заголовок', 'text', 'color_title', '#ffffff')
+								+field('Описание', 'text', 'color_text', '#ffffff')
+								+field('Подписи к заголовкам партнеров, кнопке PDF и поиску', 'text', 'color_label', '#ffffff')
+								+field('Рамки', 'text', 'color_border', '#ffffff')
+								+field('Подпись к типу карты', 'text', 'color_type', '#ffffff')
+								+field('Фон ярлыка с датой', 'text', 'color_date_bg', '#ffffff')
+								+field('Текст ярлыка с датой', 'text', 'color_date_text', '#ffffff')
+								.form__part
+									.form__subtitle Скроллбар
+									+field('Дорожка', 'text', 'color_title', '#ffffff')
+									+field('Бегунок', 'text', 'color_text', '#ffffff')
+						+button('Сохранить')(type='submit')
+				.tabs__content
+					form.tabs__forms(action='/', method='post')
+						.form
+							.form__title Структура карты
+							.form__inner
+								#group.group
+									.group-item
+										.group-item__wrapper
+											.group-item__title Недвижимость
+											.group-item__buttons
+												.group-item__button
+													+icon('plus')(width='20', height='20')
+												.group-item__button
+													+icon('edit')(width='20', height='20')
+												.group-item__button
+													+icon('close')(width='20', height='20')
+									.group-item
+										.group-item__wrapper
+											.group-item__title Фудтех
+											.group-item__buttons
+												.group-item__button
+													+icon('plus')(width='20', height='20')
+												.group-item__button
+													+icon('edit')(width='20', height='20')
+												.group-item__button
+													+icon('close')(width='20', height='20')
+										.group
+											.group-item
+												.group-item__wrapper
+													.group-item__title Фудтех 1
+													.group-item__buttons
+														.group-item__button
+															+icon('plus')(width='20', height='20')
+														.group-item__button
+															+icon('edit')(width='20', height='20')
+														.group-item__button
+															+icon('close')(width='20', height='20')
+											.group-item
+												.group-item__wrapper
+													.group-item__title Фудтех 2
+													.group-item__buttons
+														.group-item__button
+															+icon('plus')(width='20', height='20')
+														.group-item__button
+															+icon('edit')(width='20', height='20')
+														.group-item__button
+															+icon('close')(width='20', height='20')
+									.group-item
+										.group-item__wrapper
+											.group-item__title Путешествия
+											.group-item__buttons
+												.group-item__button
+													+icon('plus')(width='20', height='20')
+												.group-item__button
+													+icon('edit')(width='20', height='20')
+												.group-item__button
+													+icon('close')(width='20', height='20')
+								+button('Добавить группу', '', 'form__add-group')
 				.tabs__content 789
-
-		section.map
-
